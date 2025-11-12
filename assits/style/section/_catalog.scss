@@ -1,0 +1,156 @@
+.catalog {
+  max-width: 1250px;
+  width: 100%;
+  margin: 0 auto;
+  & h2 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    padding-top: 130px;
+  }
+}
+.catalog-container {
+  display: grid;
+  grid-template-columns: repeat(3, 2fr);
+  place-items: center;
+  gap: 50px;
+  margin-top: 60px;
+  &__chocolate,
+  &__black,
+  &__diplomat,
+  &__ctoleshnitsa,
+  &__lux,
+  &__amsterdam {
+    width: 383px;
+    height: 440px;
+    background: rgba(236, 236, 236, 1);
+    & img {
+      filter: grayscale(100%) brightness(93%) contrast(100%);
+      margin-top: 58px;
+      margin-left: 21px;
+    }
+    & span {
+      display: block;
+      font-family: Montserrat;
+      font-weight: 800;
+      font-size: 18px;
+      line-height: 160%;
+      letter-spacing: 0%;
+      padding-top: 77px;
+      margin-left: 27px;
+      color: rgba(51, 51, 51, 1);
+      &:hover {
+        transition: all 0.3s ease;
+        color: rgba(173, 33, 49, 1);
+      }
+    }
+    & p {
+      font-family: Montserrat;
+      font-weight: 400;
+      font-size: 20px;
+      padding-top: 6px;
+      padding-bottom: 32px;
+      padding-left: 27px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      color: rgba(51, 51, 51, 1);
+      &:hover {
+        transition: all 0.3s ease;
+        color: rgba(173, 33, 49, 1);
+      }
+    }
+  }
+  &__amsterdam {
+    & img {
+      margin-top: 32px;
+      margin-left: 83px;
+    }
+    & span {
+      padding-top: 52px !important;
+    }
+  }
+}
+.catalog_box {
+  width: 384px;
+  &:hover {
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+  }
+}
+.catalog-books {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  height: 75px;
+  background: rgba(173, 33, 49, 1);
+  & img {
+    margin-top: 23px;
+    margin-left: 35px;
+  }
+  & span{
+    color: white;
+  }
+}
+.catalog-books {
+  display: none;
+}
+// catalog responsive section start
+@media (max-width: 1250px) {
+  .catalog {
+    & h2 {
+      font-size: 42px;
+      margin-left: 20px;
+    }
+  }
+  .catalog-container {
+    display: grid;
+    grid-template-columns: repeat(2, 3fr);
+    place-items: center;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+  .catalog-books {
+    display: block;
+  }
+}
+@media (max-width: 860px) {
+  .catalog-container {
+    display: grid;
+    grid-template-columns: repeat(1, 6fr);
+    place-items: center;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+}
+@media (max-width: 410px) {
+  .catalog-container {
+    &__chocolate,
+    &__black,
+    &__diplomat,
+    &__ctoleshnitsa,
+    &__amsterdam,
+    &__lux {
+      width: 337px;
+      height: 420px;
+      & img {
+        width: 298px;
+        height: 183px;
+        mix-blend-mode: Darken;
+      }
+    }
+    &__amsterdam {
+      & img {
+        width: 298px;
+        height: 183px;
+        mix-blend-mode: Darken;
+        margin-left: 20px;
+      }
+    }
+  }
+  .catalog-books {
+    width: 337px;
+  }
+}
